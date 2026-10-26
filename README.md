@@ -1,10 +1,13 @@
-- Hi, I’m @Saraa-04
-- I'm a BCA student 
-- I’m interested in Programming 
-  
+# Hi, I'm Sara 👋
 
+MCA student building full-stack web apps with React, Node.js and Python.
+Looking for a software development internship.
 
-<!---
-Saraa-04/Saraa-04 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+## What I've built
+[CareerTrack](https://careertrack-app.onrender.com): a job-search and interview-preparation tracker with JWT auth, deadline alerts and analytics. ([Frontend](https://github.com/Saraa-04/careertrack-frontend) · [Backend](https://github.com/Saraa-04/careertrack-backend))
+
+## Tech
+JavaScript · React · Node.js · Express · MongoDB · Python · Django · MySQL · Java · C · Git
+
+## Currently
+Learning: testing (Vitest/Jest), data structures and algorithms
